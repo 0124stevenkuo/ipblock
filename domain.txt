@@ -1,3 +1,5 @@
+domain-name
+nginxmysql.com
 deo.shopeemobile.org
 daansports.com.tw
 digimg.store
